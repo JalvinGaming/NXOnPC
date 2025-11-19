@@ -1,0 +1,6 @@
+[submodule "nnheaders"]
+	path = nnheaders
+	url = https://github.com/open-ead/nnheaders.git
+[submodule "sead"]
+	path = sead
+	url = https://github.com/open-ead/sead.git
